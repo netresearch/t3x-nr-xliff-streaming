@@ -2,7 +2,7 @@
 
 /*
  * SPDX-License-Identifier: GPL-2.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  */
 
 declare(strict_types=1);
@@ -18,7 +18,7 @@ use Netresearch\NrXliffStreaming\Exception\InvalidXliffException;
  * Defines the contract for parsing XLIFF translation files.
  * Implementations may use different parsing strategies (streaming, DOM, etc.)
  *
- * @author Netresearch DTT GmbH
+ * @author Lufox Digital GmbH
  */
 interface XliffParserInterface
 {

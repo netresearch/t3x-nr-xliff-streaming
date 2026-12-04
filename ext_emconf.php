@@ -2,16 +2,16 @@
 
 /*
  * SPDX-License-Identifier: GPL-2.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  */
 
 $EM_CONF[$_EXTKEY] = [
     'title' => 'XLIFF Streaming Parser',
     'description' => 'Reads XLIFF 1.0, 1.2 and 2.0 with XMLReader one translation unit at a time instead of building a SimpleXML tree of the whole document.',
     'category' => 'be',
-    'author' => 'Netresearch DTT GmbH',
-    'author_email' => 'info@netresearch.de',
-    'author_company' => 'Netresearch DTT GmbH',
+    'author' => 'Lufox Digital GmbH',
+    'author_email' => 'info@lufox.de',
+    'author_company' => 'Lufox Digital GmbH',
     'state' => 'beta',
     'version' => '1.0.0',
     'constraints' => [

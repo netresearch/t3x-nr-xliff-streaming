@@ -2,7 +2,7 @@
 
 /*
  * SPDX-License-Identifier: GPL-2.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  */
 
 declare(strict_types=1);
@@ -23,7 +23,7 @@ use TYPO3\TestingFramework\Core\Unit\UnitTestCase;
  * - CWE-611: Improper Restriction of XML External Entity Reference
  * - CVSS 7.5-8.5 (HIGH severity)
  *
- * @author Netresearch DTT GmbH
+ * @author Lufox Digital GmbH
  */
 #[CoversClass(XliffStreamingParser::class)]
 final class XliffStreamingParserXXETest extends UnitTestCase

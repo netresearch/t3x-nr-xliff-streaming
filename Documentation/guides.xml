@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <guides xmlns="https://www.phpdoc.org/guides"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:noNamespaceSchemaLocation="https://www.phpdoc.org/guides/guides.xsd"
@@ -10,17 +10,17 @@
     <project title="XLIFF Streaming Parser"
              version="1.0"
              release="1.0.0"
-             copyright="since 2025 by Netresearch DTT GmbH"/>
+             copyright="since 2025 by Lufox Digital GmbH"/>
 
     <extension class="\T3Docs\Typo3DocsTheme\DependencyInjection\Typo3DocsThemeExtension"
-               edit-on-github="netresearch/t3x-nr-xliff-streaming"
+               edit-on-github="lufox-digital/t3x-nr-xliff-streaming"
                edit-on-github-branch="main"
                edit-on-github-directory="Documentation"
-               project-home="https://github.com/netresearch/t3x-nr-xliff-streaming"
-               project-contact="https://github.com/netresearch/t3x-nr-xliff-streaming/discussions"
-               project-repository="https://github.com/netresearch/t3x-nr-xliff-streaming"
-               project-issues="https://github.com/netresearch/t3x-nr-xliff-streaming/issues"
-               report-issue="https://github.com/netresearch/t3x-nr-xliff-streaming/issues"
+               project-home="https://github.com/lufox-digital/t3x-nr-xliff-streaming"
+               project-contact="https://github.com/lufox-digital/t3x-nr-xliff-streaming/discussions"
+               project-repository="https://github.com/lufox-digital/t3x-nr-xliff-streaming"
+               project-issues="https://github.com/lufox-digital/t3x-nr-xliff-streaming/issues"
+               report-issue="https://github.com/lufox-digital/t3x-nr-xliff-streaming/issues"
     />
 
     <!-- Cross-Documentation References -->

@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # TYPO3 Extension Conformance Report
 
 **Extension:** nr_xliff_streaming (v1.0.0)
@@ -163,7 +163,7 @@ use Netresearch\NrXliffStreaming\Exception\InvalidXliffException;
  * Uses XMLReader for constant memory footprint regardless of file size.
  * Provides 30x memory reduction and 60x speed improvement over SimpleXML for large files.
  *
- * @author Netresearch DTT GmbH <info@netresearch.de>
+ * @author Lufox Digital GmbH <info@lufox.de>
  */
 final class XliffStreamingParser
 {

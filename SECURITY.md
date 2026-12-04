@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Security Policy
 
 ## Supported Versions
@@ -14,7 +14,7 @@
 
 ### How to Report
 
-Use [GitHub Security Advisories](https://github.com/netresearch/t3x-nr-xliff-streaming/security/advisories/new) to report vulnerabilities privately.
+Use [GitHub Security Advisories](https://github.com/lufox-digital/t3x-nr-xliff-streaming/security/advisories/new) to report vulnerabilities privately.
 
 ### What to Include
 
@@ -46,7 +46,7 @@ This policy covers the `nr_xliff_streaming` TYPO3 extension code. For vulnerabil
 
 ## Security Design
 
-The threat model, trust boundaries and the evidence for the extension's XML hardening are in [docs/SECURITY-ASSURANCE.md](https://github.com/netresearch/t3x-nr-xliff-streaming/blob/main/docs/SECURITY-ASSURANCE.md).
+The threat model, trust boundaries and the evidence for the extension's XML hardening are in [docs/SECURITY-ASSURANCE.md](https://github.com/lufox-digital/t3x-nr-xliff-streaming/blob/main/docs/SECURITY-ASSURANCE.md).
 
 ## Safe Harbor
 

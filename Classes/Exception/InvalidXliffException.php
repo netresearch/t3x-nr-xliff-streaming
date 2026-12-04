@@ -2,7 +2,7 @@
 
 /*
  * SPDX-License-Identifier: GPL-2.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  */
 
 declare(strict_types=1);
@@ -14,6 +14,6 @@ use RuntimeException;
 /**
  * Exception thrown when XLIFF content is malformed or invalid.
  *
- * @author Netresearch DTT GmbH
+ * @author Lufox Digital GmbH
  */
 final class InvalidXliffException extends RuntimeException {}

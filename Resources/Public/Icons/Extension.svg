@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg viewBox="-75 -75 440 440" xmlns="http://www.w3.org/2000/svg">
-  <title>Netresearch DTT GmbH - XLIFF Streaming Parser</title>
+  <title>Lufox Digital GmbH - XLIFF Streaming Parser</title>
   <desc>Streaming XLIFF parser for TYPO3 for large translation files</desc>
   <g>
     <path fill="#2999a4" d="M209.6,0V31.62h32.77a26.38,26.38,0,0,1,26.44,26.43V242a26.38,26.38,0,0,1-26.44,26.44H209.6V300h47.93a42.77,42.77,0,0,0,42.86-42.86V42.89A42.76,42.76,0,0,0,257.53,0ZM43.25,0A42.76,42.76,0,0,0,.39,42.89V257.18A42.76,42.76,0,0,0,43.25,300H91.18V268.46H58.4A26.38,26.38,0,0,1,32,242v-184A26.37,26.37,0,0,1,58.4,31.62H91.18V0Z" transform="translate(-0.39 -0.04)"/>
