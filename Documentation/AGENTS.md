@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- Managed by agent: keep sections & order; edit content, not structure. Last updated: 2026-08-19 -->
 
 # Documentation/ — RST Documentation
@@ -574,7 +574,7 @@ The skill provides comprehensive guidance for all TYPO3-specific documentation n
 >
     <project title="XLIFF Streaming Parser" version="1.0" release="1.0.0"/>
     <extension class="\T3Docs\Typo3DocsTheme\DependencyInjection\Typo3DocsThemeExtension"
-               edit-on-github="netresearch/t3x-nr-xliff-streaming"
+               edit-on-github="lufox-digital/t3x-nr-xliff-streaming"
                edit-on-github-branch="main"
     />
 </guides>

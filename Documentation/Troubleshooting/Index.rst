@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: CC-BY-4.0
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
 .. include:: /Includes.rst.txt
 
@@ -383,7 +383,7 @@ Getting Help
 
 If you can't resolve your issue:
 
-1. **Check GitHub Issues**: https://github.com/netresearch/t3x-nr-xliff-streaming/issues
+1. **Check GitHub Issues**: https://github.com/lufox-digital/t3x-nr-xliff-streaming/issues
 2. **Search TYPO3 Slack**: #typo3-cms channel
 3. **Report a Bug**: Include error message, TYPO3 version, PHP version, and sample XLIFF
 

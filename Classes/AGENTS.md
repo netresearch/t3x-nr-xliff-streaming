@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- Managed by agent: keep sections & order; edit content, not structure. Last updated: 2026-08-19 -->
 
 # Classes/ — PHP Backend Code
@@ -85,7 +85,7 @@ namespace Netresearch\NrXliffStreaming\Parser;
 /**
  * Brief class description
  *
- * @author Netresearch DTT GmbH <info@netresearch.de>
+ * @author Lufox Digital GmbH <info@lufox.de>
  */
 final class ClassName
 {
@@ -151,7 +151,7 @@ Before committing code in Classes/:
 
 - [ ] File starts with `<?php` and `declare(strict_types=1);`
 - [ ] Class declared `final`
-- [ ] Complete PHPDoc block with `@author Netresearch DTT GmbH`
+- [ ] Complete PHPDoc block with `@author Lufox Digital GmbH`
 - [ ] All methods have type hints (parameters + return)
 - [ ] All public methods have PHPDoc
 - [ ] Constants use `private const` with UPPERCASE

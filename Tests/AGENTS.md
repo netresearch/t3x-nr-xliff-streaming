@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- Managed by agent: keep sections & order; edit content, not structure. Last updated: 2026-08-19 -->
 
 # Tests/ — PHPUnit Testing Guidelines
@@ -98,7 +98,7 @@ use TYPO3\TestingFramework\Core\Unit\UnitTestCase;
 /**
  * Test cases for XliffStreamingParser
  *
- * @author Netresearch DTT GmbH <info@netresearch.de>
+ * @author Lufox Digital GmbH <info@lufox.de>
  */
 #[CoversClass(XliffStreamingParser::class)]
 final class XliffStreamingParserTest extends UnitTestCase

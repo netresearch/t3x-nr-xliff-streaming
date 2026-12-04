@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: CC-BY-4.0
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
 .. include:: /Includes.rst.txt
 
@@ -104,7 +104,7 @@ For local development, the extension includes DDEV configuration.
    :caption: Terminal
 
    # Clone repository
-   git clone https://github.com/netresearch/t3x-nr-xliff-streaming.git
+   git clone https://github.com/lufox-digital/t3x-nr-xliff-streaming.git
    cd t3x-nr-xliff-streaming
 
    # Start DDEV

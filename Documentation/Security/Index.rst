@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: CC-BY-4.0
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
 .. include:: /Includes.rst.txt
 
@@ -389,7 +389,7 @@ If you discover a security vulnerability in the XLIFF Streaming Parser extension
 
 **Contact:** use GitHub's private vulnerability reporting
 (`Report a vulnerability
-<https://github.com/netresearch/t3x-nr-xliff-streaming/security/advisories/new>`__),
+<https://github.com/lufox-digital/t3x-nr-xliff-streaming/security/advisories/new>`__),
 as described in ``SECURITY.md``.
 
 **Include:**
@@ -405,7 +405,7 @@ Security Updates
 
 Subscribe to security updates:
 
-- Watch the GitHub repository: https://github.com/netresearch/t3x-nr-xliff-streaming
+- Watch the GitHub repository: https://github.com/lufox-digital/t3x-nr-xliff-streaming
 - Monitor TYPO3 Security Advisories: https://typo3.org/help/security-advisories
 - Enable Composer security advisories: https://github.com/Roave/SecurityAdvisories
 
@@ -463,4 +463,4 @@ Next Steps
 
 - :ref:`integration` - Learn how to integrate securely
 - :ref:`api` - Review the complete API reference
-- GitHub Issues: https://github.com/netresearch/t3x-nr-xliff-streaming/issues
+- GitHub Issues: https://github.com/lufox-digital/t3x-nr-xliff-streaming/issues

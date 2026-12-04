@@ -2,7 +2,7 @@
 
 /*
  * SPDX-License-Identifier: GPL-2.0-or-later
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  */
 
 declare(strict_types=1);
@@ -27,7 +27,7 @@ use XMLReader;
  * - XLIFF 1.2: urn:oasis:names:tc:xliff:document:1.2
  * - XLIFF 2.0: urn:oasis:names:tc:xliff:document:2.0
  *
- * @author Netresearch DTT GmbH
+ * @author Lufox Digital GmbH
  */
 final class XliffStreamingParser implements XliffParserInterface
 {

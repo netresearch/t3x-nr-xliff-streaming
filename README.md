@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: GPL-2.0-or-later -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # XLIFF Streaming Parser for TYPO3
 
 Streaming XLIFF parser for TYPO3. It reads XLIFF 1.0, 1.2 and 2.0 with XMLReader one translation unit at a time instead of building a SimpleXML tree of the whole document, which keeps the memory needed for large translation files low.
@@ -93,7 +93,7 @@ This extension provides built-in protection against:
 
 All XML parsing uses `LIBXML_NONET` flag to prevent network access during parsing.
 
-The security assurance case, with the threat model, trust boundaries and what callers still have to do themselves (for example bound the input size), is in [docs/SECURITY-ASSURANCE.md](https://github.com/netresearch/t3x-nr-xliff-streaming/blob/main/docs/SECURITY-ASSURANCE.md).
+The security assurance case, with the threat model, trust boundaries and what callers still have to do themselves (for example bound the input size), is in [docs/SECURITY-ASSURANCE.md](https://github.com/lufox-digital/t3x-nr-xliff-streaming/blob/main/docs/SECURITY-ASSURANCE.md).
 
 ## Requirements
 
@@ -120,26 +120,26 @@ composer analyse
 
 ## Governance and policies
 
-This extension follows the organisation-wide Netresearch policies:
+This extension follows the organisation-wide Lufox policies:
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): ownership, roles, how decisions are made and conflicts resolved.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and excluded work for the next twelve months.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): which vulnerability, licence and static-analysis findings must be fixed, by when, and how exceptions are recorded.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management): where CI and release credentials are stored, who may use them, how committed secrets are detected, and when secrets are rotated.
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md): the people and teams with administrative or write access to this repository.
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md): ownership, roles, how decisions are made and conflicts resolved.
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md): planned and excluded work for the next twelve months.
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): which vulnerability, licence and static-analysis findings must be fixed, by when, and how exceptions are recorded.
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management): where CI and release credentials are stored, who may use them, how committed secrets are detected, and when secrets are rotated.
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md): the people and teams with administrative or write access to this repository.
 
 Checks that run on pull requests in this repository:
 
-- `.github/workflows/checks.yml`: Composer Audit (fails on an advisory for an installed package) and Opengrep SAST (which findings block is set organisation-wide, see [Static analysis (SAST)](https://github.com/netresearch/.github/blob/main/SECURITY.md#static-analysis-sast)), both through `typo3-ci-workflows`' `security.yml`; Dependency Review (fails on newly added dependencies with a vulnerability of severity high or higher); PHP License Audit (`license-check.yml`, fails on an SSPL or BSL licensed Composer dependency); CodeQL with `languages: auto`, which here analyses the workflow files only, because the repository contains no JavaScript or Go (PHPStan and Opengrep cover the PHP code); Betterleaks secret scanning; zizmor for the workflow files; the pull request quality check (`pr-quality`, on non-draft pull requests only: its Quality Gate job reports the size of the change and warns on large pull requests, its Auto-Approve job approves pull requests opened from this repository by authors GitHub associates with it as owner, member or collaborator); and the aggregate gate `All security checks`, which fails when one of these jobs fails or is cancelled. The fuzz job is skipped because the repository has no `Build/phpunit.xml`, the configuration the reusable `fuzz.yml` looks for.
+- `.github/workflows/checks.yml`: Composer Audit (fails on an advisory for an installed package) and Opengrep SAST (which findings block is set organisation-wide, see [Static analysis (SAST)](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#static-analysis-sast)), both through `typo3-ci-workflows`' `security.yml`; Dependency Review (fails on newly added dependencies with a vulnerability of severity high or higher); PHP License Audit (`license-check.yml`, fails on an SSPL or BSL licensed Composer dependency); CodeQL with `languages: auto`, which here analyses the workflow files only, because the repository contains no JavaScript or Go (PHPStan and Opengrep cover the PHP code); Betterleaks secret scanning; zizmor for the workflow files; the pull request quality check (`pr-quality`, on non-draft pull requests only: its Quality Gate job reports the size of the change and warns on large pull requests, its Auto-Approve job approves pull requests opened from this repository by authors GitHub associates with it as owner, member or collaborator); and the aggregate gate `All security checks`, which fails when one of these jobs fails or is cancelled. The fuzz job is skipped because the repository has no `Build/phpunit.xml`, the configuration the reusable `fuzz.yml` looks for.
 - `.github/workflows/ci.yml`: PHP lint, code style (`.php-cs-fixer.php`), PHPStan (`phpstan.neon`) across the matrix, plus an advisory PHPStan pass against the PHPUnit the matrix resolves without the version cap (`PHPStan (unpinned PHPUnit)`), Rector, the unit suite across PHP 8.2 to 8.6 and TYPO3 13.4 and 14.3, the documentation rendering of `Documentation/`, and the aggregate gate `All CI checks`.
 - `.github/workflows/harness-verify.yml`: `Build/Scripts/verify-harness.sh`.
-- `.github/workflows/check-template-drift.yml`: the `.github/` files that the `typo3-extension` template in `netresearch/.github` manages, except those `.github/template.yaml` lists as intentional drift (`Template drift`).
+- `.github/workflows/check-template-drift.yml`: the `.github/` files that the `typo3-extension` template in `lufox-digital/.github` manages, except those `.github/template.yaml` lists as intentional drift (`Template drift`).
 - `.github/workflows/labeler.yml`: labels the pull request by the paths it changes.
 - `.github/workflows/community.yml`: greets a contributor on their first pull request; `.github/workflows/auto-merge-deps.yml`: approves and enables auto-merge for Dependabot and Renovate pull requests that carry neither the `deps-no-automerge` nor the `deps-major` label, and is skipped for all others.
 
 ## Credits
 
-Developed by [Netresearch DTT GmbH](https://www.netresearch.de)
+Developed by [Lufox Digital GmbH](https://www.lufox.de/)
 
 ## License
 

@@ -1,5 +1,5 @@
 .. SPDX-License-Identifier: CC-BY-4.0
-.. SPDX-FileCopyrightText: Netresearch DTT GmbH
+.. SPDX-FileCopyrightText: Lufox Digital GmbH
 
 .. include:: /Includes.rst.txt
 
@@ -192,7 +192,7 @@ How do I contribute?
 Where can I report bugs?
 -------------------------
 
-Report issues at: https://github.com/netresearch/t3x-nr-xliff-streaming/issues
+Report issues at: https://github.com/lufox-digital/t3x-nr-xliff-streaming/issues
 
 Include:
 
