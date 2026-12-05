@@ -22,7 +22,6 @@
 /COVERAGE.md export-ignore
 # Unanchored: the scoped copies in Classes/, Tests/, Documentation/ and .ddev/
 AGENTS.md export-ignore
-CLAUDE.md export-ignore
 /docs export-ignore
 /.bestpractices.json export-ignore
 /renovate.json export-ignore
